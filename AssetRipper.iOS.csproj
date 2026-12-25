@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net11.0-ios</TargetFramework>
+		<OutputType>Exe</OutputType>
+		<SupportedOSPlatformVersion>15.0</SupportedOSPlatformVersion>
+		<ApplicationId>io.github.assetripper.ios</ApplicationId>
+		<ApplicationTitle>AssetRipper</ApplicationTitle>
+		<ApplicationVersion>1</ApplicationVersion>
+		<ApplicationDisplayVersion>0.1</ApplicationDisplayVersion>
+		<!-- No trimming: the decompiler libraries rely on reflection. -->
+		<MtouchLink>None</MtouchLink>
+		<UseInterpreter>true</UseInterpreter>
+	</PropertyGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\AssetRipper.Export.UnityProjects\AssetRipper.Export.UnityProjects.csproj" />
+		<ProjectReference Include="..\AssetRipper.Export.PrimaryContent\AssetRipper.Export.PrimaryContent.csproj" />
+	</ItemGroup>
+</Project>
